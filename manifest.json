@@ -13,7 +13,7 @@
         "type": "keyword",
         "name": "Session Actions",
         "description": "Logout / Reboot / Shutdown / Suspend easily.",
-        "default_value": "exit"
+        "default_value": "sa"
     },
     {
         "id": "logout_command",
